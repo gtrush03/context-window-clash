@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+<defs>
+<filter id="g"><feGaussianBlur stdDeviation="40"/></filter>
+<linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#1b6b0f"/><stop offset="1" stop-color="#39ff14"/></linearGradient>
+</defs>
+<rect width="1200" height="630" fill="#07090c"/>
+<g opacity=".4" filter="url(#g)"><circle cx="900" cy="100" r="180" fill="#39ff14"/></g>
+<text x="80" y="170" font-family="JetBrains Mono, monospace" font-size="22" fill="#39ff14" letter-spacing="6">▮ BROWSER GAME · 5:00</text>
+<text x="80" y="290" font-family="JetBrains Mono, monospace" font-size="92" font-weight="700" fill="#e8ffe1">context window</text>
+<text x="80" y="385" font-family="JetBrains Mono, monospace" font-size="92" font-weight="700" fill="#39ff14">CLASH.</text>
+<rect x="80" y="450" width="1040" height="48" fill="none" stroke="#1b6b0f" stroke-width="2"/>
+<rect x="83" y="453" width="640" height="42" fill="url(#bar)"/>
+<text x="80" y="555" font-family="JetBrains Mono, monospace" font-size="20" fill="#839081" letter-spacing="3">FILL THE WINDOW. FAST. TOP THE BOARD.</text>
+</svg>
